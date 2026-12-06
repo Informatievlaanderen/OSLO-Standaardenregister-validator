@@ -18835,7 +18835,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-10-09",
+        "publicationDate": "2026-12-01",
         "specificationDocuments": [
             {
                 "name": "Implementatiemodel wegenvignetregistratie",
@@ -18877,7 +18877,12 @@
                 "resourceReference": "https://www.w3.org/TR/skos-reference/"
             }
         ],
-        "dataExamples": [],
+        "dataExamples": [
+            {
+                "name": "Voorbeeldantwoord MAGDA REST-dienst wegenvignetregistraties",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/blob/v0.2.0/resources/OSLO-wegenvignetregistratie-IM/artefacts/datavoorbeelden/wegenvignetregistratie_envelope_1.jsonld"
+            }
+        ],
         "dateOfRegistration": "2026-11-03",
         "dateOfAcknowledgementByWorkingGroup": "",
         "dateOfAcknowledgementBySteeringCommittee": "",
@@ -18898,7 +18903,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-10-09",
+        "publicationDate": "2026-12-01",
         "specificationDocuments": [
             {
                 "name": "Vocabularium wegenvignetregistratie",
