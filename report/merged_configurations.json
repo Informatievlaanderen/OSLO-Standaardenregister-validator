@@ -335,7 +335,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-06-11",
+        "publicationDate": "2026-07-04",
         "specificationDocuments": [
             {
                 "name": "Vocabularium VKBO - Onderneming",
@@ -382,7 +382,12 @@
                 "resourceReference": "https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/"
             }
         ],
-        "dataExamples": [],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-organisatie/tree/master/resources/OSLO-Organisatie-VKBO-IMPL/artefacts/datavoorbeelden"
+            }
+        ],
         "dateOfRegistration": "2026-04-21",
         "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
         "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
@@ -450,7 +455,12 @@
                 "resourceReference": "https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/"
             }
         ],
-        "dataExamples": [],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-organisatie/tree/master/resources/OSLO-Organisatie-VKBO-IMPL/artefacts/datavoorbeelden"
+            }
+        ],
         "dateOfRegistration": "2026-04-21",
         "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
         "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
@@ -5706,6 +5716,156 @@
         "repository": "OSLOthema-persoon",
         "datePublicReviewStart": "",
         "endOfPublicationDate": "",
+        "domain": "https://data.vlaanderen.be/id/concept/Domein/Generiek"
+    },
+    {
+        "title": "Implementatiemodel MAGDA-Persoon",
+        "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+        "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+        "descriptionFileName": "impl-magda-persoon.md",
+        "responsibleOrganisation": [
+            {
+                "name": "Agentschap Digitaal Vlaanderen",
+                "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+            }
+        ],
+        "publicationDate": "2026-07-30",
+        "specificationDocuments": [
+            {
+                "name": "Implementatiemodel MAGDA-Persoon",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/persoon"
+            }
+        ],
+        "documentation": [
+            {
+                "name": "MAGDA persoon.personen REST API",
+                "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+            }
+        ],
+        "reports": [],
+        "charter": {},
+        "presentations": [
+            {
+                "name": "MAGDA persoon.personen technische sessie 23/11/2026",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261123-MAGDA-OSLO-Persoon-technische-sessie.pdf?raw=true"
+            }
+        ],
+        "implementations": [
+            {
+                "name": "MAGDA persoon.personen REST API",
+                "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+            }
+        ],
+        "relevantStandards": [
+            {
+                "name": "Vocabularium MAGDA-Persoon",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#"
+            },
+            {
+                "name": "Applicatieprofiel OSLO Persoon",
+                "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
+            },
+            {
+                "name": "Vocabularium OSLO Persoon",
+                "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
+            },
+            {
+                "name": "ICEG Person Vocabulary",
+                "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
+            },
+            {
+                "name": "SEMIC Core Person Vocabulary",
+                "resourceReference": "https://vocab.belgif.be/ns/person#"
+            }
+        ],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/tree/master/resources/OSLO-Persoon-MAGDA-IM/artefacts/datavoorbeelden"
+            }
+        ],
+        "dateOfRegistration": "2026-01-01",
+        "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+        "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+        "repository": "OSLOthema-persoon",
+        "datePublicReviewStart": "n.v.t.",
+        "endOfPublicationDate": "n.v.t.",
+        "domain": "https://data.vlaanderen.be/id/concept/Domein/Generiek"
+    },
+    {
+        "title": "Vocabularium MAGDA-Persoon",
+        "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+        "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+        "descriptionFileName": "voc-magda-persoon.md",
+        "responsibleOrganisation": [
+            {
+                "name": "Agentschap Digitaal Vlaanderen",
+                "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+            }
+        ],
+        "publicationDate": "2026-11-23",
+        "specificationDocuments": [
+            {
+                "name": "Vocabularium MAGDA-Persoon",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#"
+            }
+        ],
+        "documentation": [
+            {
+                "name": "MAGDA persoon.personen REST API",
+                "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+            }
+        ],
+        "reports": [],
+        "charter": {},
+        "presentations": [
+            {
+                "name": "MAGDA persoon.personen technische sessie 23/11/2026",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261123-MAGDA-OSLO-Persoon-technische-sessie.pdf?raw=true"
+            }
+        ],
+        "implementations": [
+            {
+                "name": "MAGDA persoon.personen REST API",
+                "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+            }
+        ],
+        "relevantStandards": [
+            {
+                "name": "Implementatiemodel MAGDA-Persoon",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/persoon/"
+            },
+            {
+                "name": "Applicatieprofiel OSLO Persoon",
+                "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
+            },
+            {
+                "name": "Vocabularium OSLO Persoon",
+                "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
+            },
+            {
+                "name": "ICEG Person Vocabulary",
+                "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
+            },
+            {
+                "name": "SEMIC Core Person Vocabulary",
+                "resourceReference": "https://vocab.belgif.be/ns/person#"
+            }
+        ],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/tree/master/resources/OSLO-Persoon-MAGDA-IM/artefacts/datavoorbeelden"
+            }
+        ],
+        "dateOfRegistration": "2026-01-01",
+        "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+        "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+        "repository": "OSLOthema-persoon",
+        "datePublicReviewStart": "n.v.t.",
+        "endOfPublicationDate": "n.v.t.",
         "domain": "https://data.vlaanderen.be/id/concept/Domein/Generiek"
     },
     {
@@ -18469,7 +18629,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-09-14",
+        "publicationDate": "2026-07-31",
         "specificationDocuments": [
             {
                 "name": "Vocabularium Voertuigregistraties",
@@ -18516,7 +18676,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-08-03",
+        "publicationDate": "2026-09-30",
         "specificationDocuments": [
             {
                 "name": "Implementatiemodel Landbouwgebruiksperceel",
@@ -18570,7 +18730,12 @@
                 "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
             }
         ],
-        "dataExamples": [],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+            }
+        ],
         "dateOfRegistration": "2026-06-02",
         "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
         "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
@@ -18591,7 +18756,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-08-03",
+        "publicationDate": "2026-09-30",
         "specificationDocuments": [
             {
                 "name": "Vocabularium Landbouwgebruiksperceel",
@@ -18645,7 +18810,12 @@
                 "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
             }
         ],
-        "dataExamples": [],
+        "dataExamples": [
+            {
+                "name": "Datavoorbeelden",
+                "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+            }
+        ],
         "dateOfRegistration": "2026-06-02",
         "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
         "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
@@ -18666,7 +18836,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-08-03",
+        "publicationDate": "2026-08-04",
         "specificationDocuments": [
             {
                 "name": "Vocabularium Gebruiksperceel",
@@ -18701,7 +18871,7 @@
         "title": "Implementatiemodel zwangerschapsregistratie",
         "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
         "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
-        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
         "descriptionFileName": "impl-vitalink-zwangerschapsregistratie.md",
         "responsibleOrganisation": [
             {
@@ -18709,7 +18879,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-10-23",
+        "publicationDate": "2026-11-27",
         "specificationDocuments": [
             {
                 "name": "Implementatiemodel zwangerschapsregistratie",
@@ -18764,7 +18934,7 @@
         "title": "Vocabularium zwangerschapsregistratie",
         "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
         "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
-        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
         "descriptionFileName": "voc-vitalink-zwangerschapsregistratie.md",
         "responsibleOrganisation": [
             {
@@ -18772,7 +18942,7 @@
                 "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
             }
         ],
-        "publicationDate": "2026-10-23",
+        "publicationDate": "2026-11-27",
         "specificationDocuments": [
             {
                 "name": "Vocabularium zwangerschapsregistratie",

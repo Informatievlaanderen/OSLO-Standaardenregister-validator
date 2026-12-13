@@ -61,6 +61,8 @@ Applicatieprofiel Mobiliteit: Dienstregeling en Planning Voertuigplanning,true,t
 Vocabularium Mobiliteit: Dienstregeling en Planning,true,true,true,true,true,false,true,true,true,true,true,true,false,false,false,true,true
 Vocabularium Persoon,true,true,true,true,true,false,true,true,true,true,true,true,false,false,false,true,true
 Applicatieprofiel Persoon basis,true,true,true,true,true,false,true,true,true,true,false,false,false,false,false,true,true
+Implementatiemodel MAGDA-Persoon,true,true,true,true,true,true,true,false,true,true,true,true,true,false,true,true,true
+Vocabularium MAGDA-Persoon,true,true,true,true,true,true,true,false,true,true,true,true,true,false,true,true,true
 Vocabularium Weg,true,true,true,true,true,false,true,true,true,true,true,true,false,false,false,true,true
 Applicatieprofiel Wegenregister,true,true,true,true,true,false,true,true,true,true,true,false,false,false,false,true,true
 Applicatieprofiel Dienst Transactiemodel,true,true,true,true,true,false,true,true,false,true,true,true,false,false,false,true,true
