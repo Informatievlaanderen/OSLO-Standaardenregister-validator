@@ -19280,5 +19280,136 @@
         "datePublicReviewEnd": "",
         "endOfPublicationDate": "",
         "domain": "https://data.vlaanderen.be/id/concept/Domein/Mobiliteit"
+    },
+    {
+        "title": "Implementatiemodel Basisregisters Changefeeds",
+        "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+        "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+        "responsibleOrganisation": [
+            {
+                "name": "Agentschap Digitaal Vlaanderen",
+                "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+            }
+        ],
+        "publicationDate": "2026-12-22",
+        "descriptionFileName": "impl-basisregisters-changefeeds.md",
+        "specificationDocuments": [
+            {
+                "name": "Implementatiemodel Basisregisters Changefeeds",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/basisregisters/changefeeds"
+            }
+        ],
+        "documentation": [],
+        "charter": {},
+        "reports": [],
+        "presentations": [],
+        "implementations": [],
+        "relevantStandards": [
+            {
+                "name": "Vocabularium Basisregisters Changefeeds",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/vocabularium/basisregisters/changefeeds"
+            },
+            {
+                "name": "CloudEventsLD",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/cloudeventsld"
+            }
+        ],
+        "dataExamples": [],
+        "dateOfRegistration": "2026-11-25",
+        "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+        "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+        "datePublicReviewStart": "n.v.t.",
+        "datePublicReviewEnd": "n.v.t.",
+        "endOfPublicationDate": "n.v.t.",
+        "domain": "https://data.vlaanderen.be/id/concept/Domein/Omgeving",
+        "functionalScope": "",
+        "repository": "OSLOthema-basisregisters-changefeeds"
+    },
+    {
+        "title": "Vocabularium Basisregisters Changefeeds",
+        "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
+        "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+        "responsibleOrganisation": [
+            {
+                "name": "Agentschap Digitaal Vlaanderen",
+                "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+            }
+        ],
+        "publicationDate": "2026-12-22",
+        "descriptionFileName": "voc-basisregisters-changefeeds.md",
+        "specificationDocuments": [
+            {
+                "name": "Vocabularium Basisregisters Changefeeds",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/vocabularium/basisregisters/changefeeds"
+            }
+        ],
+        "documentation": [],
+        "charter": {},
+        "reports": [],
+        "presentations": [],
+        "implementations": [],
+        "relevantStandards": [
+            {
+                "name": "Implementatiemodel Basisregisters Changefeeds",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/basisregisters/changefeeds"
+            },
+            {
+                "name": "CloudEventsLD",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/cloudeventsld"
+            }
+        ],
+        "dataExamples": [],
+        "dateOfRegistration": "2026-11-25",
+        "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+        "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+        "datePublicReviewStart": "n.v.t.",
+        "datePublicReviewEnd": "n.v.t.",
+        "endOfPublicationDate": "n.v.t.",
+        "domain": "https://data.vlaanderen.be/id/concept/Domein/Omgeving",
+        "functionalScope": "",
+        "repository": "OSLOthema-basisregisters-changefeeds"
+    },
+    {
+        "title": "Implementatiemodel CloudEventsLD",
+        "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+        "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+        "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+        "responsibleOrganisation": [
+            {
+                "name": "Agentschap Digitaal Vlaanderen",
+                "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+            }
+        ],
+        "publicationDate": "2026-12-22",
+        "descriptionFileName": "impl-cloudeventsld.md",
+        "specificationDocuments": [
+            {
+                "name": "Implementatiemodel CloudEventsLD",
+                "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/cloudeventsld"
+            }
+        ],
+        "documentation": [],
+        "charter": {},
+        "reports": [],
+        "presentations": [],
+        "implementations": [],
+        "relevantStandards": [
+            {
+                "name": "Vocabularium CloudEventsLD",
+                "resourceReference": "https://w3id.org/cloudevents#"
+            }
+        ],
+        "dataExamples": [],
+        "dateOfRegistration": "2026-11-25",
+        "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+        "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+        "datePublicReviewStart": "n.v.t.",
+        "datePublicReviewEnd": "n.v.t.",
+        "endOfPublicationDate": "n.v.t.",
+        "domain": "https://data.vlaanderen.be/id/concept/Domein/Technologie",
+        "functionalScope": "",
+        "repository": "OSLOthema-basisregisters-changefeeds"
     }
 ]

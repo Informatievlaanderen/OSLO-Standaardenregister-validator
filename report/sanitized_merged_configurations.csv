@@ -270,3 +270,6 @@ Implementatiemodel wegenvignetregistratie,true,true,true,true,true,false,true,fa
 Vocabularium wegenvignetregistratie,true,true,true,true,true,false,true,false,false,true,false,false,false,false,false,true,true
 Implementatiemodel voertuigkenmerken,true,true,true,true,true,false,true,false,false,true,false,false,false,false,false,true,true
 Vocabularium voertuigkenmerken,true,true,true,true,true,false,true,false,false,true,false,false,false,false,false,true,true
+Implementatiemodel Basisregisters Changefeeds,true,true,true,true,true,false,true,false,false,true,true,true,true,true,true,true,true
+Vocabularium Basisregisters Changefeeds,true,true,true,true,true,false,true,false,false,true,true,true,true,true,true,true,true
+Implementatiemodel CloudEventsLD,true,true,true,true,true,false,true,false,false,true,true,true,true,true,true,true,true
